@@ -23,4 +23,7 @@ This is truly a great proposal.
 
 I am testing a new branch
 
-editing this in main branch
+## Showing how to resolve conflict
+
+Editing this on test branch
+Editing this in main branch
