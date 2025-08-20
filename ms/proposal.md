@@ -22,3 +22,9 @@ We hope to achieve a lot.
 This is truly a great proposal.
 
 I am testing a new branch
+
+## Showing how to resolve conflict
+
+Editing this on test branch
+
+
