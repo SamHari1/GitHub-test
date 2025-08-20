@@ -4,7 +4,7 @@ Projet en cours
 
 # Funding
 
-Information on funding for the project.
+CRSNG
 
 # Methods
 
